@@ -27,3 +27,5 @@ python find_duplicates.py /path/to/photos /path/to/output
 ```
 
 The CLI scans the source directory, organizes files by date, then finds duplicates and asks if you want to move them to a trash folder.
+
+**Back up your files before running.** The organizer copies (non-destructive), but the duplicate mover is one-way.
